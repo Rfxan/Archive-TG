@@ -1,7 +1,7 @@
 # Run on Unraid
 
 !!! warning "Existing installations"
-    `latest` stays on 9.x at first and moves to 10.x later. To choose the moment yourself, replace it with `drumsergio/telegram-archive:9` and `drumsergio/telegram-archive-viewer:9` in **Repository**. Switch both to `:10` only when you are ready to [upgrade](#upgrade-and-rollback). Skip the new login below if you have a working 9.x session.
+    `latest` is now 10.x. To stay on 9.x until you are ready, replace it with `drumsergio/telegram-archive:9` and `drumsergio/telegram-archive-viewer:9` in **Repository**. Switch both to `:10` only when you are ready to [upgrade](#upgrade-and-rollback). Skip the new login below if you have a working 9.x session.
 
 Unraid installs both images from **Community Applications**: `Archive-TG` is the archiver, `Archive-TG Viewer` is the web interface. They are separate containers that share one folder on disk.
 
